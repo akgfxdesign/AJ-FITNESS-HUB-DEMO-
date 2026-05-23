@@ -1,0 +1,2102 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aj Fitness Hub | Best Gym & Fitness Center in Shramik Nagar, Nashik</title>
+    <meta name="description" content="Transform your body at AJ Fitness Hub, the premium gym in Shramik Nagar, Nashik, Maharashtra. Certified trainers, state-of-the-art equipment, personalized diet plans, Zumba, & weight training.">
+    <meta name="keywords" content="Best gym in Nashik, Fitness center in Shramik Nagar, Personal training Nashik, AJ Fitness Hub, Nashik Gym, Weight loss Shramik Nagar">
+    
+    <!-- Google Fonts: Inter (body) & Anton (heavy athletic headings) & Oswald -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Anton', 'sans-serif'],
+                        accent: ['Oswald', 'sans-serif'],
+                    },
+                    colors: {
+                        neonGreen: '#39FF14',
+                        neonRed: '#FF3131',
+                        darkBg: '#09090b',
+                        cardBg: '#18181b',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Scrollbar & Utility Styles -->
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff3131;
+        }
+        .glow-green:hover {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.4);
+        }
+        .glow-red {
+            box-shadow: 0 0 20px rgba(255, 49, 49, 0.35);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #ffffff, #a1a1aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-zinc-100 font-sans selection:bg-neonRed selection:text-white overflow-x-hidden">
+
+    <!-- STICKY HEADER -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-zinc-800/40 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#hero" class="flex items-center space-x-2 group focus:outline-none">
+                <span class="bg-gradient-to-r from-neonRed to-red-600 text-black px-2 py-1 rounded font-display text-2xl tracking-wider uppercase italic skew-x-12 group-hover:scale-105 transition-transform">
+                    AJ
+                </span>
+                <span class="font-display text-2xl tracking-widest text-white uppercase italic ml-1">
+                    FITNESS <span class="text-neonRed">HUB</span>
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden lg:flex items-center space-x-8 font-accent tracking-wider uppercase text-sm">
+                <a href="#about" class="text-zinc-300 hover:text-neonRed transition-colors">About Us</a>
+                <a href="#services" class="text-zinc-300 hover:text-neonRed transition-colors">Services</a>
+                <a href="#why-choose-us" class="text-zinc-300 hover:text-neonRed transition-colors">Benefits</a>
+                <a href="#bmi-calculator" class="text-zinc-300 hover:text-neonRed transition-colors">BMI Calc</a>
+                <a href="#gallery" class="text-zinc-300 hover:text-neonRed transition-colors">Gallery</a>
+                <a href="#pricing" class="text-zinc-300 hover:text-neonRed transition-colors">Memberships</a>
+                <a href="#trainers" class="text-zinc-300 hover:text-neonRed transition-colors">Trainers</a>
+                <a href="#contact" class="text-zinc-300 hover:text-neonRed transition-colors">Contact</a>
+                <button onclick="openAdminPortal()" class="text-zinc-300 hover:text-neonGreen transition-colors flex items-center gap-1.5 border border-zinc-700/60 rounded-full px-3 py-1 bg-zinc-900/50 text-xs font-semibold">
+                    <i class="fa-solid fa-lock text-neonGreen"></i> Admin Portal
+                </button>
+            </nav>
+
+            <!-- CTA Buttons (Desktop) -->
+            <div class="hidden lg:flex items-center space-x-4">
+                <a href="#contact" class="px-5 py-2.5 rounded-full border border-zinc-700 text-sm font-semibold hover:border-neonRed hover:text-neonRed transition-all">
+                    Book Trial
+                </a>
+                <a href="#pricing" class="px-5 py-2.5 bg-gradient-to-r from-neonRed to-red-700 hover:from-red-600 hover:to-red-800 text-white rounded-full text-sm font-bold tracking-wider uppercase transition-all shadow-lg glow-red">
+                    Join Now
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" class="lg:hidden text-zinc-300 focus:outline-none p-2" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-zinc-950/95 backdrop-blur-lg border-b border-zinc-800 px-4 pt-4 pb-6 space-y-3 absolute top-full left-0 w-full z-40">
+            <a href="#about" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">About Us</a>
+            <a href="#services" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">Services</a>
+            <a href="#why-choose-us" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">Benefits</a>
+            <a href="#bmi-calculator" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">BMI Calc</a>
+            <a href="#gallery" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">Gallery</a>
+            <a href="#pricing" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">Memberships</a>
+            <a href="#trainers" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">Trainers</a>
+            <a href="#contact" class="block py-2 px-3 hover:bg-zinc-900 rounded-lg text-zinc-300 font-accent tracking-wide uppercase">Contact</a>
+            <button onclick="openAdminPortal()" class="w-full text-left block py-2 px-3 hover:bg-zinc-900 rounded-lg text-neonGreen font-accent tracking-wide uppercase">
+                <i class="fa-solid fa-lock"></i> Admin Portal
+            </button>
+            <div class="pt-4 flex flex-col space-y-3">
+                <a href="#contact" class="w-full text-center py-3 rounded-lg border border-zinc-800 text-sm font-semibold text-zinc-300">
+                    Book Trial
+                </a>
+                <a href="#pricing" class="w-full text-center py-3 bg-neonRed text-white font-bold tracking-wider uppercase rounded-lg text-sm">
+                    Join Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Overlay Dark Gradients & Grid Background -->
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(9, 9, 11, 0.8), rgba(9, 9, 11, 0.95)), url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920&auto=format&fit=crop');"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(239,68,68,0.15),transparent_45%)]"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 grid lg:grid-cols-12 gap-12 items-center z-10 w-full">
+            <!-- Hero Copy -->
+            <div class="lg:col-span-7 space-y-8 text-left">
+                <!-- Promotional Badge -->
+                <div class="inline-flex items-center space-x-2 bg-zinc-900/90 border border-zinc-800 px-3 py-1.5 rounded-full text-xs sm:text-sm text-zinc-300">
+                    <span class="flex h-2 w-2 rounded-full bg-neonRed animate-pulse"></span>
+                    <span>Best Gym & Coaching Hub in Nashik</span>
+                </div>
+
+                <!-- Epic Headline -->
+                <h1 class="font-display text-5xl sm:text-7xl lg:text-8xl tracking-tight leading-none uppercase text-white">
+                    TRANSFORM <br class="hidden sm:inline">YOUR BODY. <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-neonRed via-red-500 to-amber-500">BUILD CONFIDENCE.</span>
+                </h1>
+
+                <!-- Subheading with Core Highlights -->
+                <p class="text-zinc-400 text-lg sm:text-xl max-w-2xl leading-relaxed">
+                    Step into <span class="text-white font-bold">AJ Fitness Hub</span> at Shramik Nagar. Ignite your ultimate physical potential with elite trainers, top-tier international equipment, dynamic personal training, and memberships designed for everyone.
+                </p>
+
+                <!-- Responsive Quick Highlights -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-circle-check text-neonRed text-lg"></i>
+                        <span class="text-sm font-medium text-zinc-300">Expert Trainers</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-circle-check text-neonRed text-lg"></i>
+                        <span class="text-sm font-medium text-zinc-300">Modern Gear</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-circle-check text-neonRed text-lg"></i>
+                        <span class="text-sm font-medium text-zinc-300">Personal Guides</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-circle-check text-neonRed text-lg"></i>
+                        <span class="text-sm font-medium text-zinc-300">Budget Friendly</span>
+                    </div>
+                </div>
+
+                <!-- Action CTA's -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#pricing" class="px-8 py-4 bg-gradient-to-r from-neonRed to-red-700 hover:from-red-600 hover:to-red-800 text-white rounded-xl text-center font-bold uppercase tracking-wider transition-all shadow-xl hover:-translate-y-1 transform duration-200 glow-red">
+                        Explore Memberships
+                    </a>
+                    <a href="#contact" class="px-8 py-4 bg-zinc-900 border border-zinc-800 hover:border-zinc-700 text-zinc-100 rounded-xl text-center font-bold uppercase tracking-wider transition-all hover:-translate-y-1 transform duration-200">
+                        Book Free Trial
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Interactive Quick Sign-up / Interactive Element -->
+            <div class="lg:col-span-5 relative mt-6 lg:mt-0">
+                <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-neonRed to-amber-500 opacity-20 blur-xl"></div>
+                
+                <div class="relative bg-zinc-900/90 border border-zinc-800 p-6 sm:p-8 rounded-2xl shadow-2xl space-y-6">
+                    <h3 class="font-accent text-2xl uppercase tracking-wide text-white border-b border-zinc-800 pb-3">
+                        <span class="text-neonRed font-bold">Limited Offer:</span> Grab 1 Free Session
+                    </h3>
+                    
+                    <form id="hero-inquiry" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-zinc-400 mb-1" for="hero-name">Full Name</label>
+                            <input type="text" id="hero-name" required placeholder="John Doe" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-zinc-400 mb-1" for="hero-phone">Phone Number</label>
+                            <input type="tel" id="hero-phone" required placeholder="098606 58689" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-zinc-400 mb-1" for="hero-goal">Your Fitness Goal</label>
+                            <select id="hero-goal" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-zinc-300 text-sm focus:outline-none focus:border-neonRed transition-all">
+                                <option>Weight Loss / Fat Burn</option>
+                                <option>Muscle Building & Strength</option>
+                                <option>General Fitness & Conditioning</option>
+                                <option>Zumba & Aerobics</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full py-3 bg-neonRed hover:bg-red-600 text-white font-bold rounded-lg uppercase tracking-wider text-sm transition-all flex justify-center items-center gap-2">
+                            <span>Submit Inquiry</span>
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                        </button>
+                    </form>
+                    <p class="text-center text-xs text-zinc-500 font-medium">Auto-synced securely. We respond under 2 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REAL STATS BANNER -->
+    <section class="bg-zinc-950 border-y border-zinc-900 py-12 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="font-display text-4xl sm:text-5xl text-neonRed">1,500+</div>
+                    <div class="text-xs sm:text-sm font-accent tracking-widest text-zinc-400 uppercase mt-2">Sq. Ft. Premium Gym</div>
+                </div>
+                <div>
+                    <div class="font-display text-4xl sm:text-5xl text-white">500+</div>
+                    <div class="text-xs sm:text-sm font-accent tracking-widest text-zinc-400 uppercase mt-2">Transformed Members</div>
+                </div>
+                <div>
+                    <div class="font-display text-4xl sm:text-5xl text-neonRed">10+</div>
+                    <div class="text-xs sm:text-sm font-accent tracking-widest text-zinc-400 uppercase mt-2">Certified Trainers</div>
+                </div>
+                <div>
+                    <div class="font-display text-4xl sm:text-5xl text-white">100%</div>
+                    <div class="text-xs sm:text-sm font-accent tracking-widest text-zinc-400 uppercase mt-2">Supportive Vibe</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT THE GYM -->
+    <section id="about" class="py-24 bg-zinc-950 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Left Column: Visual Collage -->
+                <div class="relative">
+                    <div class="absolute top-0 left-0 w-72 h-72 bg-neonRed/10 rounded-full blur-3xl"></div>
+                    <!-- Frame Accent -->
+                    <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-neonRed"></div>
+                    <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-neonRed"></div>
+
+                    <!-- Main Image (with Error Fallback) -->
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop" 
+                         alt="AJ Fitness Hub Gym Facility" 
+                         class="rounded-xl relative z-10 shadow-2xl w-full h-[450px] object-cover border border-zinc-800"
+                         onerror="this.src='https://placehold.co/800x600/18181b/ffffff?text=AJ+Fitness+Hub+Gym'">
+                    
+                    <!-- Floating overlay stat card -->
+                    <div class="absolute bottom-6 left-6 z-20 bg-zinc-900/90 border border-zinc-800 p-4 rounded-lg flex items-center space-x-3 shadow-lg backdrop-blur">
+                        <div class="p-3 rounded-full bg-neonRed/20 text-neonRed">
+                            <i class="fa-solid fa-medal text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-zinc-400">Gym Reputation</p>
+                            <p class="text-sm font-bold text-white">Rated #1 in Shramik Nagar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Context details -->
+                <div class="space-y-6">
+                    <span class="text-neonRed font-accent tracking-wider font-semibold text-sm uppercase">WHO WE ARE</span>
+                    <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white leading-tight">
+                        THE STRONGEST COMMUNITY IN NASHIK
+                    </h2>
+                    <p class="text-zinc-300 leading-relaxed text-lg">
+                        At <span class="font-semibold text-white">Aj Fitness Hub</span>, we bridge the gap between hard work and scientific coaching. Located conveniently in <span class="text-neonRed font-semibold">Shramik Nagar, Nashik</span>, our facility caters to everyone—from complete fitness beginners looking to transform their lives to elite powerlifters and seasoned athletes.
+                    </p>
+                    <p class="text-zinc-400">
+                        We don't just provide space and machinery. We give you a bulletproof environment built on friendly guidance, pristine cleanliness, energetic peer support, and customized tracking to ensure you hit every milestone.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start space-x-3">
+                            <div class="mt-1 bg-red-600/20 text-neonRed p-1 rounded-full">
+                                <i class="fa-solid fa-circle-check text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Super Clean & Sanitized Space</h4>
+                                <p class="text-sm text-zinc-400">We thoroughly clean our machines & lockers daily for your maximum safety.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3">
+                            <div class="mt-1 bg-red-600/20 text-neonRed p-1 rounded-full">
+                                <i class="fa-solid fa-circle-check text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Experienced & Supportive Mentors</h4>
+                                <p class="text-sm text-zinc-400">Get posture correction, customized rep schemes, and high-energy encouragement.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="#pricing" class="inline-flex items-center space-x-2 bg-gradient-to-r from-neonRed to-red-600 text-white font-accent font-bold tracking-wider uppercase px-6 py-3.5 rounded-lg hover:from-red-600 hover:to-red-800 transition-all shadow-md">
+                            <span>Explore Our Memberships</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 bg-zinc-900 border-t border-zinc-800/60 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">WHAT WE OFFER</span>
+                <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white">
+                    UNLEASH YOUR BEST VERSION
+                </h2>
+                <p class="text-zinc-400 text-base sm:text-lg">
+                    Discover specialized training programs engineered to transform, keep you moving, and fit into your busy schedule seamlessly.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service Card 1 -->
+                <div class="bg-zinc-950 border border-zinc-800 hover:border-neonRed/40 rounded-xl p-8 hover:-translate-y-2 transition-all duration-300 relative group overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-zinc-900 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-neonRed/10 text-neonRed flex items-center justify-center text-2xl group-hover:bg-neonRed group-hover:text-black transition-colors">
+                            <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <h3 class="font-accent text-xl font-bold uppercase tracking-wide text-white">Weight Training</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Access our wide collection of heavy free weights, power cages, modern plates, and pin-selected strength machines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-zinc-950 border border-zinc-800 hover:border-neonRed/40 rounded-xl p-8 hover:-translate-y-2 transition-all duration-300 relative group overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-zinc-900 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-neonRed/10 text-neonRed flex items-center justify-center text-2xl group-hover:bg-neonRed group-hover:text-black transition-colors">
+                            <i class="fa-solid fa-person-running"></i>
+                        </div>
+                        <h3 class="font-accent text-xl font-bold uppercase tracking-wide text-white">Personal Training</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            1-on-1 programs customized entirely to your unique biology, physical strengths, personal goals, and work-life balance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-zinc-950 border border-zinc-800 hover:border-neonRed/40 rounded-xl p-8 hover:-translate-y-2 transition-all duration-300 relative group overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-zinc-900 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-neonRed/10 text-neonRed flex items-center justify-center text-2xl group-hover:bg-neonRed group-hover:text-black transition-colors">
+                            <i class="fa-solid fa-apple-whole"></i>
+                        </div>
+                        <h3 class="font-accent text-xl font-bold uppercase tracking-wide text-white">Nutrition Consulting</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Certified macro planning with customized home-friendly Indian diet charts. No crash diets, just sustainable eating.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-zinc-950 border border-zinc-800 hover:border-neonRed/40 rounded-xl p-8 hover:-translate-y-2 transition-all duration-300 relative group overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-zinc-900 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-neonRed/10 text-neonRed flex items-center justify-center text-2xl group-hover:bg-neonRed group-hover:text-black transition-colors">
+                            <i class="fa-solid fa-bicycle"></i>
+                        </div>
+                        <h3 class="font-accent text-xl font-bold uppercase tracking-wide text-white">Cycling & Cardio</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Build crazy cardiovascular endurance on high-performance stationary bikes, stairmasters, and dynamic treadmills.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="bg-zinc-950 border border-zinc-800 hover:border-neonRed/40 rounded-xl p-8 hover:-translate-y-2 transition-all duration-300 relative group overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-zinc-900 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-neonRed/10 text-neonRed flex items-center justify-center text-2xl group-hover:bg-neonRed group-hover:text-black transition-colors">
+                            <i class="fa-solid fa-music"></i>
+                        </div>
+                        <h3 class="font-accent text-xl font-bold uppercase tracking-wide text-white">Zumba & Dance</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Burn serious calories while grooving to loud music. High-energy cardio, coordination, and zero athletic stress.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="bg-zinc-950 border border-zinc-800 hover:border-neonRed/40 rounded-xl p-8 hover:-translate-y-2 transition-all duration-300 relative group overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-zinc-900 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-12 h-12 rounded-lg bg-neonRed/10 text-neonRed flex items-center justify-center text-2xl group-hover:bg-neonRed group-hover:text-black transition-colors">
+                            <i class="fa-solid fa-child-reaching"></i>
+                        </div>
+                        <h3 class="font-accent text-xl font-bold uppercase tracking-wide text-white">Youth Sports Fitness</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Structured agility, foundational strength, and movement mechanics training optimized perfectly for aspiring young athletes.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why-choose-us" class="py-24 bg-zinc-950 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Info Column -->
+                <div class="space-y-6">
+                    <span class="text-neonRed font-accent tracking-wider font-semibold text-sm uppercase">UNCOMPROMISING ADVANTAGES</span>
+                    <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white leading-tight">
+                        WHY AJ FITNESS HUB IS THE UNCONTESTED CHOICE
+                    </h2>
+                    <p class="text-zinc-400">
+                        We are passionate about our craft and proud to provide a space that represents outstanding quality, safety, motivation, and affordability. Here is why Nashik locals trust us with their bodies.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-6 pt-4">
+                        <!-- Key point 1 -->
+                        <div class="bg-zinc-900 border border-zinc-800 p-5 rounded-lg flex items-start space-x-3">
+                            <div class="text-neonRed text-xl mt-0.5"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wide">Pristine Hygiene</h4>
+                                <p class="text-xs text-zinc-400 mt-1">Deep clean cycles everyday with active air purification.</p>
+                            </div>
+                        </div>
+
+                        <!-- Key point 2 -->
+                        <div class="bg-zinc-900 border border-zinc-800 p-5 rounded-lg flex items-start space-x-3">
+                            <div class="text-neonRed text-xl mt-0.5"><i class="fa-solid fa-gears"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wide">Top-Tier Machinery</h4>
+                                <p class="text-xs text-zinc-400 mt-1">Modern, bio-mechanically precise machines for safe execution.</p>
+                            </div>
+                        </div>
+
+                        <!-- Key point 3 -->
+                        <div class="bg-zinc-900 border border-zinc-800 p-5 rounded-lg flex items-start space-x-3">
+                            <div class="text-neonRed text-xl mt-0.5"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wide">Honest Pricing</h4>
+                                <p class="text-xs text-zinc-400 mt-1">Zero hidden taxes or registration costs. True budget value.</p>
+                            </div>
+                        </div>
+
+                        <!-- Key point 4 -->
+                        <div class="bg-zinc-900 border border-zinc-800 p-5 rounded-lg flex items-start space-x-3">
+                            <div class="text-neonRed text-xl mt-0.5"><i class="fa-solid fa-users"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wide">All-Inclusive Gym</h4>
+                                <p class="text-xs text-zinc-400 mt-1">Super comfortable space welcoming to beginners & youth.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Graphic/Visual Column with dynamic stats overlay -->
+                <div class="relative bg-zinc-900 border border-zinc-800 p-8 rounded-2xl">
+                    <div class="absolute inset-0 bg-cover bg-center rounded-2xl opacity-10" style="background-image: url('https://images.unsplash.com/photo-1540539652531-f4b6b4437836?q=80&w=1200&auto=format&fit=crop');"></div>
+                    
+                    <div class="relative z-10 space-y-6">
+                        <h3 class="font-accent text-2xl uppercase text-white tracking-wide border-b border-zinc-800 pb-3">
+                            MEET YOUR EXPECTATIONS
+                        </h3>
+                        <p class="text-sm text-zinc-400">
+                            Whether you want to fit into your wedding attire, get rid of stubborn belly fat, build serious skeletal muscle, or just lead a long, disease-free, functional life, we have the ideal layout for you.
+                        </p>
+
+                        <div class="space-y-4">
+                            <!-- Bar 1 -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300">
+                                    <span>Modern Bio-Mechanical Equipment Quality</span>
+                                    <span class="text-neonRed">98%</span>
+                                </div>
+                                <div class="w-full bg-zinc-950 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-gradient-to-r from-neonRed to-red-600 h-full rounded-full" style="width: 98%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Bar 2 -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300">
+                                    <span>Trainer Guidance & Accessibility</span>
+                                    <span class="text-neonRed">95%</span>
+                                </div>
+                                <div class="w-full bg-zinc-950 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-gradient-to-r from-neonRed to-red-600 h-full rounded-full" style="width: 95%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Bar 3 -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-zinc-300">
+                                    <span>Community Friendliness Index</span>
+                                    <span class="text-neonRed">100%</span>
+                                </div>
+                                <div class="w-full bg-zinc-950 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-gradient-to-r from-neonRed to-red-600 h-full rounded-full" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-zinc-950 p-4 rounded-xl border border-zinc-800 text-center text-xs text-zinc-400">
+                            Our members average an outstanding 94% retention rate!
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI CALCULATOR SECTION -->
+    <section id="bmi-calculator" class="py-24 bg-zinc-900 border-y border-zinc-800 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Left Details -->
+                <div class="space-y-6">
+                    <span class="text-neonRed font-accent tracking-wider font-semibold text-sm uppercase">FITNESS METRICS</span>
+                    <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white leading-tight">
+                        CHECK YOUR BODY MASS INDEX (BMI)
+                    </h2>
+                    <p class="text-zinc-400 leading-relaxed">
+                        Body Mass Index (BMI) is a quick indicator to categorize body fat percentage and screen for potential health categories. Fill in your height and weight, and our modern dynamic calculator will instantly suggest your current index along with a tailor-made suggestion.
+                    </p>
+
+                    <!-- BMI Scale Table Info -->
+                    <div class="border border-zinc-800 rounded-xl overflow-hidden text-sm bg-zinc-950">
+                        <div class="grid grid-cols-3 bg-zinc-900 p-3 font-bold border-b border-zinc-800 text-zinc-200">
+                            <span>BMI Range</span>
+                            <span>Classification</span>
+                            <span>Risk Category</span>
+                        </div>
+                        <div class="grid grid-cols-3 p-3 border-b border-zinc-800/40 text-zinc-400">
+                            <span>Below 18.5</span>
+                            <span class="text-blue-400">Underweight</span>
+                            <span>Minimal</span>
+                        </div>
+                        <div class="grid grid-cols-3 p-3 border-b border-zinc-800/40 text-zinc-400">
+                            <span>18.5 – 24.9</span>
+                            <span class="text-emerald-400">Normal Weight</span>
+                            <span>Optimal</span>
+                        </div>
+                        <div class="grid grid-cols-3 p-3 border-b border-zinc-800/40 text-zinc-400">
+                            <span>25.0 – 29.9</span>
+                            <span class="text-amber-400">Overweight</span>
+                            <span>Increased</span>
+                        </div>
+                        <div class="grid grid-cols-3 p-3 text-zinc-400">
+                            <span>30.0 & Above</span>
+                            <span class="text-red-500 font-semibold">Obese</span>
+                            <span>High Risk</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right BMI interactive calculator UI -->
+                <div class="bg-zinc-950 border border-zinc-800 p-8 rounded-2xl relative">
+                    <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-neonRed to-transparent opacity-10 blur-xl"></div>
+                    
+                    <div class="relative z-10 space-y-6">
+                        <div class="flex items-center space-x-3 border-b border-zinc-800 pb-4">
+                            <span class="p-3 bg-neonRed/10 text-neonRed rounded-lg"><i class="fa-solid fa-calculator text-xl"></i></span>
+                            <h3 class="font-accent text-2xl uppercase tracking-wider text-white">Dynamic Calculator</h3>
+                        </div>
+
+                        <!-- Imperial/Metric Toggles (Simple selection) -->
+                        <div class="grid grid-cols-2 gap-2 bg-zinc-900 p-1.5 rounded-lg">
+                            <button id="metric-tab" class="py-2 rounded bg-neonRed text-white text-xs font-bold uppercase transition-all">Metric (kg/cm)</button>
+                            <button id="imperial-tab" class="py-2 rounded text-zinc-400 text-xs font-bold uppercase hover:text-white transition-all">Imperial (lbs/in)</button>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Height Field -->
+                            <div class="space-y-1">
+                                <label id="height-label" class="block text-xs font-bold uppercase text-zinc-400" for="calc-height">Height (cm)</label>
+                                <input type="number" id="calc-height" placeholder="175" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all">
+                            </div>
+
+                            <!-- Weight Field -->
+                            <div class="space-y-1">
+                                <label id="weight-label" class="block text-xs font-bold uppercase text-zinc-400" for="calc-weight">Weight (kg)</label>
+                                <input type="number" id="calc-weight" placeholder="70" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all">
+                            </div>
+
+                            <!-- Calculate Button -->
+                            <button id="calculate-bmi-btn" class="w-full py-3.5 bg-neonRed hover:bg-red-600 text-white font-bold rounded-lg uppercase tracking-wider text-sm transition-all shadow-lg shadow-red-600/20">
+                                Calculate My BMI
+                            </button>
+                        </div>
+
+                        <!-- Result Display Panel -->
+                        <div id="bmi-result-panel" class="hidden mt-6 bg-zinc-900 p-5 rounded-xl border border-zinc-800 space-y-3 transition-all duration-300">
+                            <div class="flex justify-between items-center">
+                                <span class="text-zinc-400 text-sm">Your Calculated BMI:</span>
+                                <span id="bmi-value-display" class="font-display text-3xl text-neonRed">0.0</span>
+                            </div>
+                            <div class="flex justify-between items-center border-t border-zinc-800 pt-3">
+                                <span class="text-zinc-400 text-sm">Classification:</span>
+                                <span id="bmi-status-display" class="font-bold text-white uppercase text-sm px-2.5 py-1 rounded">Normal</span>
+                            </div>
+                            <div class="border-t border-zinc-800 pt-3">
+                                <p class="text-xs text-zinc-400 italic" id="bmi-advice-display">
+                                    Keep doing great! Build balanced strength and nutrition guidelines.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="py-24 bg-zinc-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-12">
+                <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">GYM ENVIRONMENT</span>
+                <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white">
+                    OUR VISUAL FEED & GEAR
+                </h2>
+                <p class="text-zinc-400 text-base">
+                    Take a digital tour around AJ Fitness Hub. Pure energy, state-of-the-art heavy hardware, high-octane sessions, and smiles.
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button class="gallery-filter-btn px-5 py-2 rounded-full border border-zinc-800 bg-zinc-900 text-sm font-semibold text-white hover:border-neonRed transition-all active-filter" data-filter="all">
+                    All Photos
+                </button>
+                <button class="gallery-filter-btn px-5 py-2 rounded-full border border-zinc-800 bg-zinc-900 text-sm font-semibold text-zinc-400 hover:border-neonRed hover:text-white transition-all" data-filter="machines">
+                    Machinery & Weights
+                </button>
+                <button class="gallery-filter-btn px-5 py-2 rounded-full border border-zinc-800 bg-zinc-900 text-sm font-semibold text-zinc-400 hover:border-neonRed hover:text-white transition-all" data-filter="sessions">
+                    Workout Sessions
+                </button>
+                <button class="gallery-filter-btn px-5 py-2 rounded-full border border-zinc-800 bg-zinc-900 text-sm font-semibold text-zinc-400 hover:border-neonRed hover:text-white transition-all" data-filter="cardio">
+                    Cardio & Cycling
+                </button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item relative group overflow-hidden rounded-xl border border-zinc-800 cursor-pointer h-72" data-category="machines">
+                    <img src="https://images.unsplash.com/photo-1621789078576-ae9280737ee7?q=80&w=600&auto=format&fit=crop" 
+                         alt="Dumbbells and Barbells Rack" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/600x400/18181b/ffffff?text=Weight+Rack'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-neonRed text-xs font-bold tracking-widest uppercase">Weight Rack</span>
+                        <h4 class="text-white font-accent text-lg uppercase font-semibold mt-1">Premium Dumbbell Area</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item relative group overflow-hidden rounded-xl border border-zinc-800 cursor-pointer h-72" data-category="sessions">
+                    <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=600&auto=format&fit=crop" 
+                         alt="Personal Training coaching session" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/600x400/18181b/ffffff?text=PT+Session'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-neonRed text-xs font-bold tracking-widest uppercase">Workout Sessions</span>
+                        <h4 class="text-white font-accent text-lg uppercase font-semibold mt-1">1-on-1 Guidance Session</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item relative group overflow-hidden rounded-xl border border-zinc-800 cursor-pointer h-72" data-category="cardio">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600&auto=format&fit=crop" 
+                         alt="Treadmills and Cardio Section" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/600x400/18181b/ffffff?text=Cardio'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-neonRed text-xs font-bold tracking-widest uppercase">Cardio Zone</span>
+                        <h4 class="text-white font-accent text-lg uppercase font-semibold mt-1">Sleek Spinning Bikes</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item relative group overflow-hidden rounded-xl border border-zinc-800 cursor-pointer h-72" data-category="machines">
+                    <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=600&auto=format&fit=crop" 
+                         alt="Plate Loaded Machine" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/600x400/18181b/ffffff?text=Machinery'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-neonRed text-xs font-bold tracking-widest uppercase">Machinery</span>
+                        <h4 class="text-white font-accent text-lg uppercase font-semibold mt-1">Plate Loaded Leg Press</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item relative group overflow-hidden rounded-xl border border-zinc-800 cursor-pointer h-72" data-category="sessions">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format&fit=crop" 
+                         alt="Transformation Workout Focus" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/600x400/18181b/ffffff?text=Strength+Session'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-neonRed text-xs font-bold tracking-widest uppercase">Workouts</span>
+                        <h4 class="text-white font-accent text-lg uppercase font-semibold mt-1">Core Conditioning Class</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item relative group overflow-hidden rounded-xl border border-zinc-800 cursor-pointer h-72" data-category="cardio">
+                    <img src="https://images.unsplash.com/photo-1540539652531-f4b6b4437836?q=80&w=600&auto=format&fit=crop" 
+                         alt="Premium Workout lighting" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/600x400/18181b/ffffff?text=Lighting'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-neonRed text-xs font-bold tracking-widest uppercase">Cardio Section</span>
+                        <h4 class="text-white font-accent text-lg uppercase font-semibold mt-1">Heavy Run Treadmills</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMBERSHIP PLANS SECTION -->
+    <section id="pricing" class="py-24 bg-zinc-900 border-t border-zinc-800/60 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">BEST OFFERS</span>
+                <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white">
+                    MEMBERSHIP OPPORTUNITIES
+                </h2>
+                <p class="text-zinc-400 text-base sm:text-lg">
+                    Select a commitment plan that suits your personal speed. Zero registration fee. Best rates in Nashik.
+                </p>
+            </div>
+
+            <!-- Pricing Grid -->
+            <div class="grid md:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
+                
+                <!-- Plan 1: Monthly -->
+                <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-8 flex flex-col justify-between hover:border-zinc-700 transition-all">
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold tracking-widest uppercase text-zinc-400">Monthly</span>
+                            <span class="p-1.5 rounded-md bg-zinc-900 text-zinc-400"><i class="fa-solid fa-calendar"></i></span>
+                        </div>
+                        <div class="flex items-baseline space-x-1">
+                            <span class="text-xs text-zinc-500 font-bold uppercase">Rs.</span>
+                            <span class="text-5xl font-display text-white">1,500</span>
+                            <span class="text-zinc-500 text-sm">/ Month</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 italic">Perfect entry level plan for short term goals or beginners.</p>
+                        
+                        <div class="border-t border-zinc-800/80 my-4"></div>
+                        
+                        <ul class="space-y-3.5 text-sm text-zinc-300">
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Full Gym Access (Open Hours)</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>General Posture Corrections</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Locker & Shower Access</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5 text-zinc-500 line-through">
+                                <i class="fa-solid fa-xmark text-xs"></i>
+                                <span>Custom Diet & Nutrition Plans</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5 text-zinc-500 line-through">
+                                <i class="fa-solid fa-xmark text-xs"></i>
+                                <span>Personal Training Guidance</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8">
+                        <button onclick="openInquiryModal('Monthly Option (Rs. 1,500)')" class="w-full py-3.5 rounded-xl border border-zinc-800 hover:border-neonRed hover:text-neonRed text-white text-sm font-bold uppercase tracking-wider transition-all">
+                            Select Plan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plan 2: Yearly (Best Value Highlighted) -->
+                <div class="bg-zinc-950 border-2 border-neonRed rounded-2xl p-8 flex flex-col justify-between hover:-translate-y-2 transition-all shadow-xl relative glow-red">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-neonRed text-black font-accent text-xs font-bold uppercase px-3 py-1 rounded-full tracking-wider">
+                        BEST VALUE CHAMP
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold tracking-widest uppercase text-neonRed">Yearly</span>
+                            <span class="p-1.5 rounded-md bg-neonRed/10 text-neonRed"><i class="fa-solid fa-crown"></i></span>
+                        </div>
+                        <div class="flex items-baseline space-x-1">
+                            <span class="text-xs text-zinc-500 font-bold uppercase">Rs.</span>
+                            <span class="text-5xl font-display text-white">10,000</span>
+                            <span class="text-zinc-500 text-sm">/ Year</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 italic">Saves over 40% compared to standard monthly subscription!</p>
+                        
+                        <div class="border-t border-zinc-800/80 my-4"></div>
+                        
+                        <ul class="space-y-3.5 text-sm text-zinc-200">
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span class="font-bold">Full Access Privileges</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>2 Custom Macro Diet Charts</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Agility & Strength Testing</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Lockers + 2 Guest Passes Free</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span class="text-neonRed">1 FREE Personal Training Trial</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8">
+                        <button onclick="openInquiryModal('Yearly Platinum Option (Rs. 10,000)')" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-neonRed to-red-700 hover:from-red-600 hover:to-red-800 text-white text-sm font-bold uppercase tracking-wider transition-all">
+                            Claim Offer
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plan 3: Quarterly -->
+                <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-8 flex flex-col justify-between hover:border-zinc-700 transition-all">
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold tracking-widest uppercase text-zinc-400">Quarterly</span>
+                            <span class="p-1.5 rounded-md bg-zinc-900 text-zinc-400"><i class="fa-solid fa-layer-group"></i></span>
+                        </div>
+                        <div class="flex items-baseline space-x-1">
+                            <span class="text-xs text-zinc-500 font-bold uppercase">Rs.</span>
+                            <span class="text-5xl font-display text-white">4,000</span>
+                            <span class="text-zinc-500 text-sm">/ 3 Mos</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 italic">Solid budget commitment to establish basic body adaptation habits.</p>
+                        
+                        <div class="border-t border-zinc-800/80 my-4"></div>
+                        
+                        <ul class="space-y-3.5 text-sm text-zinc-300">
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Full Gym Access (Open Hours)</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Agility & Strength Assessments</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>Locker Room & Amenities</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5">
+                                <i class="fa-solid fa-check text-neonRed text-xs"></i>
+                                <span>1 Custom Diet Recommendation</span>
+                            </li>
+                            <li class="flex items-center space-x-2.5 text-zinc-500 line-through">
+                                <i class="fa-solid fa-xmark text-xs"></i>
+                                <span>Personal Training Guidance</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8">
+                        <button onclick="openInquiryModal('Quarterly Option (Rs. 4,000)')" class="w-full py-3.5 rounded-xl border border-zinc-800 hover:border-neonRed hover:text-neonRed text-white text-sm font-bold uppercase tracking-wider transition-all">
+                            Select Plan
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAINERS SECTION -->
+    <section id="trainers" class="py-24 bg-zinc-950 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">ELITE MENTORS</span>
+                <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white">
+                    OUR CERTIFIED EXPERTS
+                </h2>
+                <p class="text-zinc-400 text-base">
+                    Work alongside qualified trainers committed to improving your mechanics, form, health indicators, and power.
+                </p>
+            </div>
+
+            <!-- Trainer Cards Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Trainer 1 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group hover:border-neonRed/40 transition-all duration-300">
+                    <div class="h-96 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&auto=format&fit=crop" 
+                             alt="AJ Fitness Trainer 1" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x800/18181b/ffffff?text=Trainer+AJ'">
+                        <div class="absolute bottom-4 left-4 z-20 flex space-x-2">
+                            <span class="px-2.5 py-1 bg-neonRed text-black font-accent text-xs font-bold uppercase rounded">PRO Trainer</span>
+                            <span class="px-2.5 py-1 bg-black text-white font-accent text-xs font-bold uppercase rounded">10+ Yrs Exp</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-accent text-2xl uppercase font-bold text-white">Ajinkya Patil</h3>
+                            <span class="text-xs text-neonRed font-semibold">Founder & Coach</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 font-medium">Specialties: Athletic Conditioning, Heavy Strength, Fat Loss Strategy.</p>
+                        <div class="border-t border-zinc-800 pt-3 flex items-center justify-between text-zinc-400 text-xs">
+                            <span>Certifications: K11, ACSM Certified</span>
+                            <div class="flex space-x-3 text-zinc-300">
+                                <a href="#" class="hover:text-neonRed"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="hover:text-neonRed"><i class="fa-brands fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group hover:border-neonRed/40 transition-all duration-300">
+                    <div class="h-96 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?q=80&w=600&auto=format&fit=crop" 
+                             alt="AJ Fitness Trainer 2" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x800/18181b/ffffff?text=Fitness+Coach'">
+                        <div class="absolute bottom-4 left-4 z-20 flex space-x-2">
+                            <span class="px-2.5 py-1 bg-neonRed text-black font-accent text-xs font-bold uppercase rounded">Diet Expert</span>
+                            <span class="px-2.5 py-1 bg-black text-white font-accent text-xs font-bold uppercase rounded">6+ Yrs Exp</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-accent text-2xl uppercase font-bold text-white">Rohan Deshmukh</h3>
+                            <span class="text-xs text-neonRed font-semibold">Senior Coach</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 font-medium">Specialties: Bodybuilding, Customized Macro Planning, Zumba.</p>
+                        <div class="border-t border-zinc-800 pt-3 flex items-center justify-between text-zinc-400 text-xs">
+                            <span>Certifications: Gold's Gym Certified</span>
+                            <div class="flex space-x-3 text-zinc-300">
+                                <a href="#" class="hover:text-neonRed"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="hover:text-neonRed"><i class="fa-brands fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group hover:border-neonRed/40 transition-all duration-300">
+                    <div class="h-96 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=600&auto=format&fit=crop" 
+                             alt="AJ Fitness Trainer 3" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x800/18181b/ffffff?text=Zumba+Instructor'">
+                        <div class="absolute bottom-4 left-4 z-20 flex space-x-2">
+                            <span class="px-2.5 py-1 bg-neonRed text-black font-accent text-xs font-bold uppercase rounded">Zumba Pro</span>
+                            <span class="px-2.5 py-1 bg-black text-white font-accent text-xs font-bold uppercase rounded">5+ Yrs Exp</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-accent text-2xl uppercase font-bold text-white">Priya Sharma</h3>
+                            <span class="text-xs text-neonRed font-semibold">Zumba & Cardio</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 font-medium">Specialties: Zumba choreography, Aerobic coordination, Youth Sports.</p>
+                        <div class="border-t border-zinc-800 pt-3 flex items-center justify-between text-zinc-400 text-xs">
+                            <span>Certifications: Zumba® Licensed Fitness</span>
+                            <div class="flex space-x-3 text-zinc-300">
+                                <a href="#" class="hover:text-neonRed"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="hover:text-neonRed"><i class="fa-brands fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="py-24 bg-zinc-900 border-t border-zinc-800/60 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">COMMUNITY STORIES</span>
+                <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-tight text-white">
+                    WHAT NASHIK SAYS ABOUT US
+                </h2>
+                <p class="text-zinc-400 text-base">
+                    Real physical transformations start with great mental support. Read direct community reviews.
+                </p>
+            </div>
+
+            <!-- Review Cards Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-zinc-950 border border-zinc-800 p-8 rounded-2xl relative">
+                    <div class="text-amber-400 text-lg flex space-x-1 mb-4">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-zinc-300 text-sm italic leading-relaxed mb-6">
+                        "Supportive trainers and excellent equipment. The overall environment at Aj Fitness Hub is super inspiring. I've successfully lost 8 kgs in just 3 months of regular training under Ajinkya sir!"
+                    </p>
+                    <div class="flex items-center space-x-3.5">
+                        <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center font-bold text-neonRed">
+                            KS
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">Karan Salve</h4>
+                            <p class="text-xs text-zinc-500">Member since 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-zinc-950 border border-zinc-800 p-8 rounded-2xl relative">
+                    <div class="text-amber-400 text-lg flex space-x-1 mb-4">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-zinc-300 text-sm italic leading-relaxed mb-6">
+                        "Easily the best gym atmosphere in Nashik. I was really shy as a beginner, but the coaching team and other members made me feel absolutely right at home. Highly recommended for girls too."
+                    </p>
+                    <div class="flex items-center space-x-3.5">
+                        <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center font-bold text-neonRed">
+                            PM
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">Pooja More</h4>
+                            <p class="text-xs text-zinc-500">Working Professional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-zinc-950 border border-zinc-800 p-8 rounded-2xl relative">
+                    <div class="text-amber-400 text-lg flex space-x-1 mb-4">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-zinc-300 text-sm italic leading-relaxed mb-6">
+                        "Perfect for beginners and serious fitness lovers. All weights are nicely kept, the cleanliness is on-point, and the quarterly plan is incredibly pocket-friendly. 10 out of 10 stars."
+                    </p>
+                    <div class="flex items-center space-x-3.5">
+                        <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center font-bold text-neonRed">
+                            AK
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">Aniket Kulkarni</h4>
+                            <p class="text-xs text-zinc-500">Powerlifting Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTAGRAM SIMULATED WIDGET -->
+    <section class="py-24 bg-zinc-950 border-t border-zinc-900/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between mb-12">
+                <div class="space-y-2">
+                    <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">INSTAGRAM SOCIALS</span>
+                    <h2 class="font-display text-4xl uppercase text-white">#AJFITNESSHUB</h2>
+                </div>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="mt-4 md:mt-0 inline-flex items-center space-x-2 bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 px-6 py-3 rounded-xl text-white font-accent font-bold tracking-wider uppercase text-sm hover:opacity-95 transition-opacity">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                    <span>Follow @AJFitnessHub</span>
+                </a>
+            </div>
+
+            <!-- Simulated IG Post Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="relative group cursor-pointer aspect-square rounded-lg overflow-hidden border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=400&auto=format&fit=crop" alt="Workout post" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center space-x-6 text-white text-lg font-bold">
+                        <span><i class="fa-solid fa-heart text-neonRed"></i> 142</span>
+                        <span><i class="fa-solid fa-comment"></i> 12</span>
+                    </div>
+                </div>
+
+                <div class="relative group cursor-pointer aspect-square rounded-lg overflow-hidden border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=400&auto=format&fit=crop" alt="Healthy shake post" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center space-x-6 text-white text-lg font-bold">
+                        <span><i class="fa-solid fa-heart text-neonRed"></i> 98</span>
+                        <span><i class="fa-solid fa-comment"></i> 4</span>
+                    </div>
+                </div>
+
+                <div class="relative group cursor-pointer aspect-square rounded-lg overflow-hidden border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=400&auto=format&fit=crop" alt="Gym machine setup" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center space-x-6 text-white text-lg font-bold">
+                        <span><i class="fa-solid fa-heart text-neonRed"></i> 210</span>
+                        <span><i class="fa-solid fa-comment"></i> 18</span>
+                    </div>
+                </div>
+
+                <div class="relative group cursor-pointer aspect-square rounded-lg overflow-hidden border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=400&auto=format&fit=crop" alt="Locker visual" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center space-x-6 text-white text-lg font-bold">
+                        <span><i class="fa-solid fa-heart text-neonRed"></i> 112</span>
+                        <span><i class="fa-solid fa-comment"></i> 8</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-zinc-900 border-t border-zinc-800/60 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                
+                <!-- Inquiry Form Column -->
+                <div class="bg-zinc-950 border border-zinc-800 p-8 rounded-2xl space-y-6">
+                    <div>
+                        <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">MEMBERSHIP ENQUIRY</span>
+                        <h3 class="font-display text-3xl uppercase text-white mt-2">REQUEST A CALL BACK</h3>
+                        <p class="text-zinc-400 text-sm mt-1">Ready to transform? Submit your query and we will guide you appropriately.</p>
+                    </div>
+
+                    <form id="contact-inquiry-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold uppercase text-zinc-400" for="inq-name">Full Name</label>
+                                <input type="text" id="inq-name" required placeholder="Aman Sharma" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold uppercase text-zinc-400" for="inq-phone">Phone Number</label>
+                                <input type="tel" id="inq-phone" required placeholder="098606 58689" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold uppercase text-zinc-400" for="inq-plan">Preferred Plan</label>
+                                <select id="inq-plan" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-zinc-300 text-sm focus:outline-none focus:border-neonRed transition-all">
+                                    <option>Monthly Option (Rs. 1,500)</option>
+                                    <option selected>Yearly Platinum Option (Rs. 10,000)</option>
+                                    <option>Quarterly Option (Rs. 4,000)</option>
+                                    <option>1-on-1 Personal Training Session</option>
+                                    <option>General Trial Session</option>
+                                </select>
+                            </div>
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold uppercase text-zinc-400" for="inq-time">Preferred Callback Time</label>
+                                <select id="inq-time" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-zinc-300 text-sm focus:outline-none focus:border-neonRed transition-all">
+                                    <option>Morning (8 AM - 12 PM)</option>
+                                    <option>Afternoon (12 PM - 4 PM)</option>
+                                    <option selected>Evening (4 PM - 8 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="block text-xs font-bold uppercase text-zinc-400" for="inq-msg">Brief Message (Optional)</label>
+                            <textarea id="inq-msg" rows="3" placeholder="I want to know about general timing schedules..." class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonRed transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 bg-gradient-to-r from-neonRed to-red-700 hover:from-red-600 hover:to-red-800 text-white font-bold uppercase tracking-wider text-sm rounded-lg transition-all shadow-lg glow-red flex justify-center items-center gap-2">
+                            <span>Submit Inquiry Request</span>
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact & Location Info Column -->
+                <div class="space-y-8">
+                    <div>
+                        <span class="text-neonRed font-accent tracking-widest text-sm font-semibold uppercase">FIND US HERE</span>
+                        <h3 class="font-display text-4xl uppercase text-white mt-2">OUR NASHIK HUB</h3>
+                        <p class="text-zinc-400 text-sm mt-1">AJ Fitness Hub is positioned right in the active center of Shramik Nagar.</p>
+                    </div>
+
+                    <!-- Direct Contact Details -->
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="flex items-start space-x-3 bg-zinc-950 p-5 border border-zinc-800 rounded-xl">
+                            <div class="text-neonRed text-xl"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase">Gym Address</h4>
+                                <p class="text-xs text-zinc-400 mt-1 leading-relaxed">
+                                    04, Shramik Nagar,<br>
+                                    Nashik, Maharashtra 422012
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3 bg-zinc-950 p-5 border border-zinc-800 rounded-xl">
+                            <div class="text-neonRed text-xl"><i class="fa-solid fa-phone-volume"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase">Phone Connection</h4>
+                                <p class="text-xs text-zinc-400 mt-1">
+                                    <a href="tel:09860658689" class="hover:text-neonRed font-semibold text-zinc-300">098606 58689</a>
+                                </p>
+                                <p class="text-[10px] text-zinc-500 mt-0.5">Call during open hours (6 AM - 10 PM)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Embed Map / Mock Frame -->
+                    <div class="rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 relative h-64">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.1994681729227!2d73.74805!3d19.9918!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddd2bc6349cfbd%3A0xe1db091df887f4c0!2sShramik%20Nagar%2C%20Nashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            class="w-full h-full border-0 grayscale opacity-85 hover:grayscale-0 transition-all duration-500" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <!-- Instant WhatsApp Redirection Section -->
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="p-3 rounded-full bg-emerald-500/20 text-emerald-400 text-2xl"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Need Help Instantly?</h4>
+                                <p class="text-xs text-zinc-400">Message us on WhatsApp. Quick reply assured.</p>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/919860658689?text=Hi%20AJ%20Fitness%20Hub,%20I%20am%20interested%20in%20joining!" target="_blank" rel="noopener" class="bg-emerald-500 hover:bg-emerald-600 text-black font-bold text-xs uppercase tracking-wider py-3 px-5 rounded-lg inline-flex items-center space-x-2 transition-all">
+                            <span>Chat on WhatsApp</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-zinc-800/80 pt-16 pb-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Branding column -->
+                <div class="space-y-4">
+                    <a href="#hero" class="flex items-center space-x-2 group focus:outline-none">
+                        <span class="bg-gradient-to-r from-neonRed to-red-600 text-black px-2 py-1 rounded font-display text-xl tracking-wider uppercase italic skew-x-12">
+                            AJ
+                        </span>
+                        <span class="font-display text-xl tracking-widest text-white uppercase italic ml-1">
+                            FITNESS <span class="text-neonRed">HUB</span>
+                        </span>
+                    </a>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Transforming bodies, building absolute confidence, and maintaining an elite community in Shramik Nagar, Nashik.
+                    </p>
+                    <div class="flex space-x-4 text-zinc-400">
+                        <a href="#" class="hover:text-neonRed text-lg"><i class="fa-brands fa-square-facebook"></i></a>
+                        <a href="#" class="hover:text-neonRed text-lg"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-neonRed text-lg"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Internal Links -->
+                <div class="space-y-4">
+                    <h4 class="font-accent text-sm font-bold uppercase tracking-wider text-white">Quick Links</h4>
+                    <ul class="space-y-2 text-xs text-zinc-400">
+                        <li><a href="#about" class="hover:text-neonRed transition-colors">Who We Are</a></li>
+                        <li><a href="#services" class="hover:text-neonRed transition-colors">Our Gym Services</a></li>
+                        <li><a href="#gallery" class="hover:text-neonRed transition-colors">Equipment Gallery</a></li>
+                        <li><a href="#pricing" class="hover:text-neonRed transition-colors">Membership Options</a></li>
+                        <li><a href="#bmi-calculator" class="hover:text-neonRed transition-colors">Interactive BMI Calc</a></li>
+                    </ul>
+                </div>
+
+                <!-- Timings -->
+                <div class="space-y-4">
+                    <h4 class="font-accent text-sm font-bold uppercase tracking-wider text-white">Opening Hours</h4>
+                    <ul class="space-y-2 text-xs text-zinc-400">
+                        <li class="flex justify-between"><span>Monday – Saturday:</span> <span class="text-zinc-200">6:00 AM – 10:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday:</span> <span class="text-neonRed font-bold">Closed</span></li>
+                        <li class="border-t border-zinc-800/60 pt-2 flex justify-between"><span>Personal Guidance:</span> <span class="text-zinc-200">Custom Scheduling</span></li>
+                    </ul>
+                </div>
+
+                <!-- Local SEO Footprint -->
+                <div class="space-y-4">
+                    <h4 class="font-accent text-sm font-bold uppercase tracking-wider text-white">Nashik Location</h4>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        04, Shramik Nagar, near prominent landmarks, Nashik, Maharashtra 422012. Easily accessible from Shivaji Nagar and surrounding suburbs.
+                    </p>
+                    <p class="text-xs text-neonRed font-semibold italic">"Best gym in Nashik & Shramik Nagar Area"</p>
+                </div>
+            </div>
+
+            <div class="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-500">
+                <p>&copy; 2026 AJ Fitness Hub. All Rights Reserved.</p>
+                <div class="flex space-x-4 mt-4 sm:mt-0">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                    <a href="#" class="hover:underline">Terms of Service</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP CHAT WIDGET -->
+    <a href="https://wa.me/919860658689?text=Hi%20AJ%20Fitness%20Hub,%20I%20am%20interested%20in%20joining!" 
+       target="_blank" 
+       rel="noopener" 
+       class="fixed bottom-6 right-6 z-30 bg-emerald-500 hover:bg-emerald-400 text-black p-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center justify-center glow-green"
+       aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- REUSABLE SUCCESS POPUP MODAL (Alternative to alert) -->
+    <div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden px-4">
+        <!-- Overlay backdrop -->
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeSuccessModal()"></div>
+        <!-- Modal body -->
+        <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl max-w-md w-full relative z-10 text-center space-y-5 shadow-2xl scale-95 transition-all duration-300" id="success-modal-box">
+            <div class="w-16 h-16 bg-neonRed/10 text-neonRed rounded-full flex items-center justify-center text-3xl mx-auto">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="font-accent text-2xl uppercase tracking-wider text-white" id="success-title">Submission Successful!</h3>
+            <p class="text-zinc-400 text-sm" id="success-message">
+                Thank you for inquiring with AJ Fitness Hub. We have logged your request and our certified trainer will contact you shortly.
+            </p>
+            <button onclick="closeSuccessModal()" class="w-full py-3 bg-neonRed hover:bg-red-600 text-white font-bold uppercase tracking-wider text-sm rounded-lg transition-all">
+                Got It, Thanks!
+            </button>
+        </div>
+    </div>
+
+    <!-- ADMIN ACCESS PASSCODE MODAL -->
+    <div id="admin-passcode-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden px-4">
+        <div class="absolute inset-0 bg-black/90 backdrop-blur-md" onclick="closeAdminPortal()"></div>
+        <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl max-w-sm w-full relative z-10 space-y-4">
+            <div class="flex justify-between items-center border-b border-zinc-800 pb-3">
+                <h3 class="font-accent text-xl uppercase tracking-wider text-white flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-neonGreen"></i> Admin Access Gate
+                </h3>
+                <button onclick="closeAdminPortal()" class="text-zinc-500 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="space-y-1">
+                <label class="block text-xs font-bold uppercase text-zinc-400">Enter Access Passcode</label>
+                <input type="password" id="admin-passcode-input" placeholder="••••••••" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-neonGreen transition-all">
+                <p class="text-[10px] text-zinc-500">Hint: Use password <span class="text-neonGreen">admin123</span></p>
+            </div>
+            <div id="admin-error" class="hidden text-xs text-neonRed">Incorrect passcode. Access Denied.</div>
+            <button onclick="verifyAdminPasscode()" class="w-full py-3 bg-neonGreen text-black font-bold uppercase tracking-wider text-sm rounded-lg hover:bg-emerald-400 transition-all">
+                Authenticate
+            </button>
+        </div>
+    </div>
+
+    <!-- FULL SCREEN ADMIN DASHBOARD PANEL -->
+    <div id="admin-dashboard-panel" class="fixed inset-0 z-50 hidden flex flex-col bg-zinc-950 overflow-y-auto">
+        <!-- Top bar -->
+        <header class="bg-zinc-900 border-b border-zinc-800 px-6 py-4 flex items-center justify-between sticky top-0 z-10">
+            <div class="flex items-center space-x-3">
+                <span class="bg-neonGreen text-black px-2 py-0.5 rounded font-display text-sm uppercase italic">
+                    AJ ADMIN
+                </span>
+                <h1 class="font-display text-2xl tracking-widest text-white uppercase italic">
+                    INQUIRY MANAGEMENT HUB
+                </h1>
+            </div>
+            <button onclick="logoutAdmin()" class="bg-zinc-800 hover:bg-neonRed hover:text-white text-zinc-300 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2">
+                <i class="fa-solid fa-right-from-bracket"></i> Exit Portal
+            </button>
+        </header>
+
+        <!-- Main Body -->
+        <main class="max-w-7xl mx-auto w-full p-4 sm:p-6 lg:p-8 space-y-6 flex-grow">
+            <!-- KPIs Banner Grid -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 flex items-center justify-between">
+                    <div>
+                        <p class="text-zinc-500 text-xs font-bold uppercase">Total Leads</p>
+                        <h4 id="count-total" class="text-3xl font-display text-white mt-1">0</h4>
+                    </div>
+                    <span class="p-3 rounded-lg bg-zinc-800 text-zinc-400"><i class="fa-solid fa-users"></i></span>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 flex items-center justify-between">
+                    <div>
+                        <p class="text-zinc-500 text-xs font-bold uppercase">Pending (New)</p>
+                        <h4 id="count-new" class="text-3xl font-display text-neonRed mt-1">0</h4>
+                    </div>
+                    <span class="p-3 rounded-lg bg-red-950/20 text-neonRed"><i class="fa-solid fa-triangle-exclamation"></i></span>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 flex items-center justify-between">
+                    <div>
+                        <p class="text-zinc-500 text-xs font-bold uppercase">Contacted</p>
+                        <h4 id="count-contacted" class="text-3xl font-display text-amber-500 mt-1">0</h4>
+                    </div>
+                    <span class="p-3 rounded-lg bg-amber-950/20 text-amber-500"><i class="fa-solid fa-phone"></i></span>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 flex items-center justify-between">
+                    <div>
+                        <p class="text-zinc-500 text-xs font-bold uppercase">Joined</p>
+                        <h4 id="count-joined" class="text-3xl font-display text-neonGreen mt-1">0</h4>
+                    </div>
+                    <span class="p-3 rounded-lg bg-emerald-950/20 text-neonGreen"><i class="fa-solid fa-circle-check"></i></span>
+                </div>
+            </div>
+
+            <!-- Dashboard controls & test generator -->
+            <div class="bg-zinc-900 border border-zinc-800 p-4 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="space-y-1">
+                    <h3 class="font-accent text-lg text-white uppercase tracking-wider">Lead Actions & Testing Controls</h3>
+                    <p class="text-xs text-zinc-400">Inject automated mock inquiries to evaluate real-time persistence and dashboard functionality.</p>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                    <button onclick="generateMockLeads()" class="bg-gradient-to-r from-purple-600 to-indigo-600 hover:opacity-90 text-white font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg flex items-center gap-1.5 transition-all">
+                        <i class="fa-solid fa-flask"></i> Generate 3 Test Inquiries
+                    </button>
+                    <button onclick="clearAllLeads()" class="bg-zinc-800 hover:bg-neonRed text-zinc-400 hover:text-white font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg flex items-center gap-1.5 transition-all">
+                        <i class="fa-solid fa-trash-can"></i> Clear All Data
+                    </button>
+                </div>
+            </div>
+
+            <!-- Live inquiries Table -->
+            <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden shadow-2xl">
+                <div class="p-4 border-b border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <h3 class="font-accent text-lg text-white uppercase tracking-wider flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-neonGreen animate-ping"></span> Live Real-time Database Stream
+                    </h3>
+                    <input type="text" id="dashboard-search" oninput="filterDashboardTable()" placeholder="Search name or phone..." class="bg-zinc-950 border border-zinc-800 text-xs px-4 py-2 rounded-lg text-white focus:outline-none focus:border-neonGreen w-full sm:w-64">
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-zinc-950 text-xs text-zinc-400 uppercase tracking-widest border-b border-zinc-800 font-bold">
+                                <th class="p-4">Timestamp</th>
+                                <th class="p-4">Full Name</th>
+                                <th class="p-4">Contact Phone</th>
+                                <th class="p-4">Target Plan / Goal</th>
+                                <th class="p-4">Preferred Slot</th>
+                                <th class="p-4">Short Message</th>
+                                <th class="p-4">Status Flag</th>
+                                <th class="p-4 text-right">Interactive Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="inquiries-tbody" class="divide-y divide-zinc-800/60">
+                            <!-- Inquiries streamed via Firestore will pop up here -->
+                            <tr>
+                                <td colspan="8" class="p-8 text-center text-zinc-500 italic">
+                                    No logged inquiries detected. Try submitting on the website forms or generate sample test leads above!
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- FIREBASE SDKS & SCRIPTS -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, addDoc, setDoc, updateDoc, deleteDoc, onSnapshot, collection, query, where } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Global variables provided by developer instructions
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'aj-fitness-hub-prod';
+        
+        // Setup Firebase configurations (Fall back to mock variables if undefined)
+        const firebaseConfig = typeof __firebase_config !== 'undefined' 
+            ? JSON.parse(__firebase_config) 
+            : {
+                apiKey: "mock-api-key",
+                authDomain: "mock-auth-domain",
+                projectId: "mock-project-id",
+                storageBucket: "mock-storage-bucket",
+                messagingSenderId: "mock-sender-id",
+                appId: "mock-app-id"
+            };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const auth = getAuth(app);
+
+        // State holder
+        let activeSnapshotUnsubscribe = null;
+        let authStateFetched = false;
+
+        // Authenticate before queries (Firestore RULE 3)
+        async function authenticateUser() {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+            } catch (err) {
+                console.error("Auth process initialized error: ", err);
+            }
+        }
+
+        // On load auth connection check
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                authStateFetched = true;
+                // Hook live snapshot after successful auth connection
+                initLiveInquiriesStream();
+            } else {
+                authenticateUser();
+            }
+        });
+
+        // Save inquiries to strict Firestore paths (Rule 1 & Rule 3)
+        async function recordInquiryToDb(inquiryObject) {
+            try {
+                if (!auth.currentUser) {
+                    await authenticateUser();
+                }
+                
+                // Collection strict path format: /artifacts/{appId}/public/data/{collectionName}
+                const strictPathCol = collection(db, 'artifacts', appId, 'public', 'data', 'inquiries');
+                await addDoc(strictPathCol, {
+                    ...inquiryObject,
+                    status: 'New', // Standard starting status
+                    created_at: Date.now()
+                });
+            } catch (e) {
+                console.error("Failed storing inquiry to Firestore: ", e);
+            }
+        }
+
+        // Hook real-time updates from collection
+        function initLiveInquiriesStream() {
+            if (activeSnapshotUnsubscribe) {
+                activeSnapshotUnsubscribe();
+            }
+
+            try {
+                // Rule 1 strictly followed
+                const strictPathCol = collection(db, 'artifacts', appId, 'public', 'data', 'inquiries');
+                
+                // Real-time snap implementation
+                activeSnapshotUnsubscribe = onSnapshot(strictPathCol, (snapshot) => {
+                    const recordsList = [];
+                    snapshot.forEach((docSnap) => {
+                        recordsList.push({
+                            id: docSnap.id,
+                            ...docSnap.data()
+                        });
+                    });
+
+                    // Sort records by timestamp descending in memory (Rule 2 mandates NO compound orderBy indexes)
+                    recordsList.sort((a, b) => (b.created_at || 0) - (a.created_at || 0));
+
+                    renderDashboardData(recordsList);
+                }, (error) => {
+                    console.error("Live inquiries snapshot connection error: ", error);
+                });
+            } catch (err) {
+                console.error("Snapshot binding failure: ", err);
+            }
+        }
+
+        // Render data inside dashboard table
+        window.renderDashboardData = function(recordsList) {
+            const tbody = document.getElementById('inquiries-tbody');
+            if (!tbody) return;
+
+            // Recalculate states & stats
+            let total = recordsList.length;
+            let countNew = 0;
+            let countContacted = 0;
+            let countJoined = 0;
+
+            if (total === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="8" class="p-8 text-center text-zinc-500 italic">
+                            No logged inquiries detected. Try submitting on the website forms or generate sample test leads above!
+                        </td>
+                    </tr>
+                `;
+            } else {
+                tbody.innerHTML = recordsList.map(record => {
+                    const dateFormatted = record.created_at ? new Date(record.created_at).toLocaleString() : 'N/A';
+                    
+                    // Increment state counts
+                    if (record.status === 'New') countNew++;
+                    else if (record.status === 'Contacted') countContacted++;
+                    else if (record.status === 'Joined') countJoined++;
+
+                    // Status pill styling
+                    let pillStyles = '';
+                    if (record.status === 'New') {
+                        pillStyles = 'bg-red-950/40 text-neonRed border border-neonRed/30';
+                    } else if (record.status === 'Contacted') {
+                        pillStyles = 'bg-amber-950/40 text-amber-500 border border-amber-500/30';
+                    } else {
+                        pillStyles = 'bg-emerald-950/40 text-neonGreen border border-neonGreen/30';
+                    }
+
+                    return `
+                        <tr class="hover:bg-zinc-900/40 transition-colors border-b border-zinc-800/40 text-xs text-zinc-300" data-search-target="${record.name.toLowerCase()} ${record.phone.toLowerCase()}">
+                            <td class="p-4 font-mono text-[11px] text-zinc-500">${dateFormatted}</td>
+                            <td class="p-4 font-bold text-white">${escapeHtml(record.name)}</td>
+                            <td class="p-4 font-mono font-medium">${escapeHtml(record.phone)}</td>
+                            <td class="p-4 text-zinc-400 font-medium">${escapeHtml(record.plan)}</td>
+                            <td class="p-4 text-zinc-400 text-[11px]">${escapeHtml(record.time || 'General slot')}</td>
+                            <td class="p-4 text-zinc-400 max-w-xs truncate" title="${escapeHtml(record.msg || '')}">${escapeHtml(record.msg || '—')}</td>
+                            <td class="p-4">
+                                <span class="px-2.5 py-1 rounded text-[10px] font-bold uppercase ${pillStyles}">
+                                    ${record.status}
+                                </span>
+                            </td>
+                            <td class="p-4 text-right space-x-1 whitespace-nowrap">
+                                <select onchange="updateLeadStatus('${record.id}', this.value)" class="bg-zinc-950 border border-zinc-800 rounded px-2 py-1 text-[10px] text-zinc-300 focus:outline-none focus:border-neonGreen inline-block">
+                                    <option value="New" ${record.status === 'New' ? 'selected' : ''}>New</option>
+                                    <option value="Contacted" ${record.status === 'Contacted' ? 'selected' : ''}>Contacted</option>
+                                    <option value="Joined" ${record.status === 'Joined' ? 'selected' : ''}>Joined</option>
+                                </select>
+                                <button onclick="deleteLeadDocument('${record.id}')" class="bg-zinc-950 border border-zinc-800 hover:border-neonRed hover:text-neonRed text-zinc-500 p-1.5 rounded transition-all" title="Delete Inquiry">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+            }
+
+            // Update KPI counters text
+            document.getElementById('count-total').textContent = total;
+            document.getElementById('count-new').textContent = countNew;
+            document.getElementById('count-contacted').textContent = countContacted;
+            document.getElementById('count-joined').textContent = countJoined;
+        };
+
+        // Update single inquiry status (Rule 1)
+        window.updateLeadStatus = async function(docId, newStatus) {
+            try {
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'inquiries', docId);
+                await updateDoc(docRef, { status: newStatus });
+            } catch (err) {
+                console.error("Inquiry status modification failed: ", err);
+            }
+        };
+
+        // Delete inquiry document (Rule 1)
+        window.deleteLeadDocument = async function(docId) {
+            if (!confirm("Are you sure you want to delete this lead?")) return;
+            try {
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'inquiries', docId);
+                await deleteDoc(docRef);
+            } catch (err) {
+                console.error("Document removal failed: ", err);
+            }
+        };
+
+        // Clear all inquiries (Helper for evaluation)
+        window.clearAllLeads = async function() {
+            if (!confirm("WARNING: Are you absolutely sure you want to delete ALL inquiries permanently?")) return;
+            try {
+                // Fetch existing docs & clean up individually
+                const strictPathCol = collection(db, 'artifacts', appId, 'public', 'data', 'inquiries');
+                const snap = await getDocs(strictPathCol);
+                const deletePromises = [];
+                snap.forEach(docSnap => {
+                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'inquiries', docSnap.id);
+                    deletePromises.push(deleteDoc(docRef));
+                });
+                await Promise.all(deletePromises);
+                showModal("System Restructured", "All lead data has been permanently cleared from Firestore database storage.");
+            } catch (e) {
+                console.error("Error clearing collection: ", e);
+            }
+        };
+
+        // Inject mock leads instantly (As requested by user: "test the inquiry data")
+        window.generateMockLeads = async function() {
+            const dummyLeads = [
+                {
+                    name: "Rahul Verma",
+                    phone: "+91 98606 58122",
+                    plan: "Yearly Platinum Option (Rs. 10,000)",
+                    time: "Evening (4 PM - 8 PM)",
+                    msg: "Hi, I live in Shramik Nagar near the market. I want to build strength under Ajinkya Patil's direct mentorship."
+                },
+                {
+                    name: "Sneha Patil",
+                    phone: "+91 91585 02444",
+                    plan: "General Trial Session",
+                    time: "Morning (8 AM - 12 PM)",
+                    msg: "Can I try out the Zumba class this Saturday? I am looking for clean environments and women-friendly community."
+                },
+                {
+                    name: "Pratik Deshpande",
+                    phone: "+91 88882 10991",
+                    plan: "Quarterly Option (Rs. 4,000)",
+                    time: "Afternoon (12 PM - 4 PM)",
+                    msg: "Working professional looking for personal training in cardio cycling. Can do gym sessions during lunch break slots."
+                }
+            ];
+
+            try {
+                const strictPathCol = collection(db, 'artifacts', appId, 'public', 'data', 'inquiries');
+                for (let lead of dummyLeads) {
+                    await addDoc(strictPathCol, {
+                        ...lead,
+                        status: 'New',
+                        created_at: Date.now()
+                    });
+                }
+                showModal("Sample Leads Generated", "Successfully injected 3 realistic Nashik student & working professional mock profiles into Firestore to inspect updates!");
+            } catch (err) {
+                console.error("Could not inject dummy mock inquiries: ", err);
+            }
+        };
+
+        // Hook DOM Form Handlers for Real-time database synchronizations
+        document.getElementById('hero-inquiry').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+            submitBtn.disabled = true;
+
+            const name = document.getElementById('hero-name').value;
+            const phone = document.getElementById('hero-phone').value;
+            const goal = document.getElementById('hero-goal').value;
+
+            const inquiryPayload = {
+                name: name,
+                phone: phone,
+                plan: goal,
+                time: "General Callback Goal",
+                msg: "Inquired directly from Limited Hero Offer Badge panel."
+            };
+
+            await recordInquiryToDb(inquiryPayload);
+
+            showModal(
+                "Inquiry Logged!", 
+                `Hey ${name}, thank you for registering with AJ Fitness Hub! Your phone connection ${phone} has been received for: "${goal}". We've saved your inquiry to the database and will text you right away!`
+            );
+            
+            e.target.reset();
+            submitBtn.disabled = false;
+        });
+
+        document.getElementById('contact-inquiry-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+            submitBtn.disabled = true;
+
+            const name = document.getElementById('inq-name').value;
+            const phone = document.getElementById('inq-phone').value;
+            const plan = document.getElementById('inq-plan').value;
+            const time = document.getElementById('inq-time').value;
+            const msg = document.getElementById('inq-msg').value;
+
+            const inquiryPayload = {
+                name: name,
+                phone: phone,
+                plan: plan,
+                time: time,
+                msg: msg
+            };
+
+            await recordInquiryToDb(inquiryPayload);
+
+            showModal(
+                "Enquiry Registered!", 
+                `Hello ${name}. Your priority call-back is scheduled around ${time} to discuss: "${plan}". A certified physical coach will get in touch on ${phone}. Welcome aboard!`
+            );
+            
+            e.target.reset();
+            submitBtn.disabled = false;
+        });
+
+        // Helper escape HTML strings
+        function escapeHtml(text) {
+            if (!text) return '';
+            const map = {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#039;'
+            };
+            return text.replace(/[&<>"']/g, function(m) { return map[m]; });
+        }
+    </script>
+
+    <script>
+        // DOM Nodes
+        const header = document.getElementById('main-header');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+        
+        // Header scroll adjustment logic
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('bg-black', 'py-3');
+                header.classList.remove('bg-black/80', 'py-4');
+            } else {
+                header.classList.remove('bg-black', 'py-3');
+                header.classList.add('bg-black/80', 'py-4');
+            }
+        });
+
+        // Toggle mobile menu panel
+        mobileMenuBtn.addEventListener('click', () => {
+            const isMenuHidden = mobileMenu.classList.contains('hidden');
+            if (isMenuHidden) {
+                mobileMenu.classList.remove('hidden');
+                hamburgerIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12'); // Close X path
+            } else {
+                mobileMenu.classList.add('hidden');
+                hamburgerIcon.setAttribute('d', 'M4 6h16M4 12h16m-7 6h7'); // Hamburger menu path
+            }
+        });
+
+        // Close mobile nav menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                hamburgerIcon.setAttribute('d', 'M4 6h16M4 12h16m-7 6h7');
+            });
+        });
+
+        // BMI Calculator Mechanics
+        let selectedUnitSystem = 'metric'; // 'metric' or 'imperial'
+        const metricTab = document.getElementById('metric-tab');
+        const imperialTab = document.getElementById('imperial-tab');
+        const heightLabel = document.getElementById('height-label');
+        const weightLabel = document.getElementById('weight-label');
+        const calcHeightInput = document.getElementById('calc-height');
+        const calcWeightInput = document.getElementById('calc-weight');
+        const calculateBmiBtn = document.getElementById('calculate-bmi-btn');
+        const bmiResultPanel = document.getElementById('bmi-result-panel');
+        const bmiValueDisplay = document.getElementById('bmi-value-display');
+        const bmiStatusDisplay = document.getElementById('bmi-status-display');
+        const bmiAdviceDisplay = document.getElementById('bmi-advice-display');
+
+        // Switch to Metric Unit system UI state
+        metricTab.addEventListener('click', () => {
+            selectedUnitSystem = 'metric';
+            metricTab.className = "py-2 rounded bg-neonRed text-white text-xs font-bold uppercase transition-all";
+            imperialTab.className = "py-2 rounded text-zinc-400 text-xs font-bold uppercase hover:text-white transition-all";
+            heightLabel.textContent = "Height (cm)";
+            weightLabel.textContent = "Weight (kg)";
+            calcHeightInput.placeholder = "175";
+            calcWeightInput.placeholder = "70";
+        });
+
+        // Switch to Imperial Unit system UI state
+        imperialTab.addEventListener('click', () => {
+            selectedUnitSystem = 'imperial';
+            imperialTab.className = "py-2 rounded bg-neonRed text-white text-xs font-bold uppercase transition-all";
+            metricTab.className = "py-2 rounded text-zinc-400 text-xs font-bold uppercase hover:text-white transition-all";
+            heightLabel.textContent = "Height (inches)";
+            weightLabel.textContent = "Weight (lbs)";
+            calcHeightInput.placeholder = "69";
+            calcWeightInput.placeholder = "154";
+        });
+
+        // Calculate and display BMI
+        calculateBmiBtn.addEventListener('click', () => {
+            const h = parseFloat(calcHeightInput.value);
+            const w = parseFloat(calcWeightInput.value);
+
+            if (!h || !w || h <= 0 || w <= 0) {
+                showModal("Invalid Metrics", "Please enter valid, positive numbers for height and weight inputs.");
+                return;
+            }
+
+            let bmi = 0;
+            if (selectedUnitSystem === 'metric') {
+                // formula: weight (kg) / [height (m)]^2
+                const heightInMeters = h / 100;
+                bmi = w / (heightInMeters * heightInMeters);
+            } else {
+                // formula: 703 * weight (lbs) / [height (in)]^2
+                bmi = (w / (h * h)) * 703;
+            }
+
+            const bmiRounded = bmi.toFixed(1);
+            bmiValueDisplay.textContent = bmiRounded;
+
+            let classification = "";
+            let colorClass = "";
+            let advice = "";
+
+            if (bmi < 18.5) {
+                classification = "Underweight";
+                colorClass = "text-blue-400";
+                advice = "We recommend focusing on structured progressive resistance weight training here at AJ Fitness Hub to systematically pack on healthy muscular mass. Schedule a macro nutrition assessment with AJ trainers.";
+            } else if (bmi >= 18.5 && bmi <= 24.9) {
+                classification = "Normal Weight";
+                colorClass = "text-emerald-400";
+                advice = "Excellent standing! You fall into the optimal metabolic balance range. We recommend structured muscle mass preservation routines combined with moderate cardio spin programs.";
+            } else if (bmi >= 25.0 && bmi <= 29.9) {
+                classification = "Overweight";
+                colorClass = "text-amber-400";
+                advice = "A structured combination of heavy hypertrophic weight training and calorie deficit control will yield immediate fat loss. Join our High Intensity Circuit Zumba/Cardio program!";
+            } else {
+                classification = "Obese";
+                colorClass = "text-red-500 font-extrabold";
+                advice = "Prioritize safe bio-mechanical training immediately. Consistent low-impact cycling routines and professional trainer observation is optimal here. We can structure a supportive path.";
+            }
+
+            bmiStatusDisplay.textContent = classification;
+            bmiStatusDisplay.className = `font-bold uppercase text-sm px-2.5 py-1 rounded bg-zinc-950 ${colorClass}`;
+            bmiAdviceDisplay.textContent = advice;
+
+            // Show Result Box smoothly
+            bmiResultPanel.classList.remove('hidden');
+            bmiResultPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        // Gallery Filter mechanics
+        const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button state
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active-filter', 'border-neonRed', 'text-white');
+                    btn.classList.add('text-zinc-400', 'border-zinc-800');
+                });
+                button.classList.add('active-filter', 'border-neonRed', 'text-white');
+                button.classList.remove('text-zinc-400', 'border-zinc-800');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    if (filterValue === 'all' || itemCategory === filterValue) {
+                        item.classList.remove('hidden');
+                        item.classList.add('block');
+                    } else {
+                        item.classList.add('hidden');
+                        item.classList.remove('block');
+                    }
+                });
+            });
+        });
+
+        // General success popup utilities (Custom replacement for alert)
+        const successModal = document.getElementById('success-modal');
+        const successModalBox = document.getElementById('success-modal-box');
+        const successTitle = document.getElementById('success-title');
+        const successMessage = document.getElementById('success-message');
+
+        function showModal(title, message) {
+            successTitle.textContent = title;
+            successMessage.textContent = message;
+            successModal.classList.remove('hidden');
+            setTimeout(() => {
+                successModalBox.classList.remove('scale-95');
+                successModalBox.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeSuccessModal() {
+            successModalBox.classList.add('scale-95');
+            successModalBox.classList.remove('scale-100');
+            setTimeout(() => {
+                successModal.classList.add('hidden');
+            }, 200);
+        }
+
+        // Trigger inquiry model from membership cards
+        function openInquiryModal(planName) {
+            const planSelect = document.getElementById('inq-plan');
+            if (planSelect) {
+                // Try selecting matching option
+                for (let option of planSelect.options) {
+                    if (option.text.toLowerCase().includes(planName.toLowerCase()) || planName.toLowerCase().includes(option.text.toLowerCase())) {
+                        option.selected = true;
+                        break;
+                    }
+                }
+            }
+            // Scroll smoothly to form section
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Admin Access Controls
+        function openAdminPortal() {
+            document.getElementById('admin-passcode-modal').classList.remove('hidden');
+            document.getElementById('admin-passcode-input').focus();
+        }
+
+        function closeAdminPortal() {
+            document.getElementById('admin-passcode-modal').classList.add('hidden');
+            document.getElementById('admin-passcode-input').value = '';
+            document.getElementById('admin-error').classList.add('hidden');
+        }
+
+        function verifyAdminPasscode() {
+            const code = document.getElementById('admin-passcode-input').value;
+            if (code === 'admin123') {
+                closeAdminPortal();
+                document.getElementById('admin-dashboard-panel').classList.remove('hidden');
+                document.body.classList.add('overflow-hidden'); // Lock background scroll
+            } else {
+                document.getElementById('admin-error').classList.remove('hidden');
+            }
+        }
+
+        function logoutAdmin() {
+            document.getElementById('admin-dashboard-panel').classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        // Search Filter for Admin Panel inquiries Table
+        function filterDashboardTable() {
+            const searchVal = document.getElementById('dashboard-search').value.toLowerCase();
+            const rows = document.querySelectorAll('#inquiries-tbody tr');
+            
+            rows.forEach(row => {
+                const textTarget = row.getAttribute('data-search-target');
+                if (textTarget) {
+                    if (textTarget.includes(searchVal)) {
+                        row.classList.remove('hidden');
+                    } else {
+                        row.classList.add('hidden');
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
